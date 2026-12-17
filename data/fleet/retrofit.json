@@ -565,9 +565,9 @@
   }
  ],
  "no_card": [],
- "remaining": 41,
- "checked_at": "2026-12-18T03:34+09:00",
- "last_result": "2026-12-17 고칠 것 없음 (https://issuepick1.blogspot.com/2026/10/blog-post.html, 카드·다듬기 실패 또는 뽑을 값 없음)",
+ "remaining": 40,
+ "checked_at": "2026-12-18T05:27+09:00",
+ "last_result": "2026-12-17 고칠 것 없음 (https://picktopic1.blogspot.com/2026/10/blog-post_09.html, 카드·다듬기 실패 또는 뽑을 값 없음)",
  "polish_skip": [
   {
    "url": "https://gaganam1.blogspot.com/2026/10/60.html",
@@ -583,6 +583,11 @@
    "url": "https://issuepick1.blogspot.com/2026/10/blog-post.html",
    "at": "2026-12-17",
    "why": "뜻이 달라짐: 구분 문장: 구분됩니다 → 이 경우와 다릅니다 (같은 구분을 다르게 말함)"
+  },
+  {
+   "url": "https://picktopic1.blogspot.com/2026/10/blog-post_09.html",
+   "at": "2026-12-17",
+   "why": "뜻이 달라짐: 일할계산은 날짜(일) 단위로 나눠 금액을 따지는 방식을 말합니다 → 금액을 날짜(일) 단위로 나눠 따지는 방식입니다 (정의 내용이 같고 어순만 다름)"
   }
  ],
  "polished": [
