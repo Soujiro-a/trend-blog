@@ -566,8 +566,8 @@
  ],
  "no_card": [],
  "remaining": 41,
- "checked_at": "2026-12-17T06:52+09:00",
- "last_result": "2026-12-16 고침 — gaganams1 https://gaganams1.blogspot.com/2026/10/blog-post_08.html",
+ "checked_at": "2026-12-18T03:34+09:00",
+ "last_result": "2026-12-17 고칠 것 없음 (https://issuepick1.blogspot.com/2026/10/blog-post.html, 카드·다듬기 실패 또는 뽑을 값 없음)",
  "polish_skip": [
   {
    "url": "https://gaganam1.blogspot.com/2026/10/60.html",
@@ -578,6 +578,11 @@
    "url": "https://gaganams1.blogspot.com/2026/10/blog-post.html",
    "at": "2026-11-16",
    "why": "뜻이 달라짐: 이염 단락: '번질 수 있어, 밝은 색 니트나...' → 문장 분리 (문장 나누기뿐입니다.)"
+  },
+  {
+   "url": "https://issuepick1.blogspot.com/2026/10/blog-post.html",
+   "at": "2026-12-17",
+   "why": "뜻이 달라짐: 구분 문장: 구분됩니다 → 이 경우와 다릅니다 (같은 구분을 다르게 말함)"
   }
  ],
  "polished": [
