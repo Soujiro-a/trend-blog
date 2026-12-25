@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-24",
+ "last_date": "2026-12-25",
  "done": [
   {
    "at": "2026-09-30T05:39:29+09:00",
@@ -634,12 +634,21 @@
     "문장 다듬기"
    ],
    "cost_usd": 0.2187
+  },
+  {
+   "at": "2026-12-26T04:25:06+09:00",
+   "blog": "issuecatch1",
+   "url": "https://issuecatch1.blogspot.com/2026/10/2.html",
+   "changes": [
+    "문장 다듬기"
+   ],
+   "cost_usd": 0.1769
   }
  ],
  "no_card": [],
- "remaining": 31,
- "checked_at": "2026-12-25T04:38+09:00",
- "last_result": "2026-12-24 고침 — picktopic https://picktopic1.blogspot.com/2026/10/blog-post_10.html",
+ "remaining": 30,
+ "checked_at": "2026-12-26T04:25+09:00",
+ "last_result": "2026-12-25 고침 — issuecatch1 https://issuecatch1.blogspot.com/2026/10/2.html",
  "polish_skip": [
   {
    "url": "https://gaganam1.blogspot.com/2026/10/60.html",
@@ -719,6 +728,7 @@
   "https://gaganamc1.blogspot.com/2026/10/blog-post_09.html",
   "https://gaganams1.blogspot.com/2026/10/blog-post_09.html",
   "https://issuepick1.blogspot.com/2026/10/60.html",
-  "https://picktopic1.blogspot.com/2026/10/blog-post_10.html"
+  "https://picktopic1.blogspot.com/2026/10/blog-post_10.html",
+  "https://issuecatch1.blogspot.com/2026/10/2.html"
  ]
 }
