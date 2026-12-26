@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-25",
+ "last_date": "2026-12-26",
  "done": [
   {
    "at": "2026-09-30T05:39:29+09:00",
@@ -643,12 +643,21 @@
     "문장 다듬기"
    ],
    "cost_usd": 0.1769
+  },
+  {
+   "at": "2026-12-27T03:16:24+09:00",
+   "blog": "gaganamissue",
+   "url": "https://gaganamissue.blogspot.com/2026/10/dcc.html",
+   "changes": [
+    "문장 다듬기"
+   ],
+   "cost_usd": 0.2454
   }
  ],
  "no_card": [],
- "remaining": 30,
- "checked_at": "2026-12-26T04:25+09:00",
- "last_result": "2026-12-25 고침 — issuecatch1 https://issuecatch1.blogspot.com/2026/10/2.html",
+ "remaining": 29,
+ "checked_at": "2026-12-27T03:16+09:00",
+ "last_result": "2026-12-26 고침 — gaganamissue https://gaganamissue.blogspot.com/2026/10/dcc.html",
  "polish_skip": [
   {
    "url": "https://gaganam1.blogspot.com/2026/10/60.html",
@@ -729,6 +738,7 @@
   "https://gaganams1.blogspot.com/2026/10/blog-post_09.html",
   "https://issuepick1.blogspot.com/2026/10/60.html",
   "https://picktopic1.blogspot.com/2026/10/blog-post_10.html",
-  "https://issuecatch1.blogspot.com/2026/10/2.html"
+  "https://issuecatch1.blogspot.com/2026/10/2.html",
+  "https://gaganamissue.blogspot.com/2026/10/dcc.html"
  ]
 }
