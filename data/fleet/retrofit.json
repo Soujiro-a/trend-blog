@@ -1,5 +1,5 @@
 {
- "last_date": "2027-01-01",
+ "last_date": "2027-01-02",
  "done": [
   {
    "at": "2026-09-30T05:39:29+09:00",
@@ -707,12 +707,21 @@
     "문장 다듬기"
    ],
    "cost_usd": 0.2033
+  },
+  {
+   "at": "2027-01-03T04:01:30+09:00",
+   "blog": "fastopic1",
+   "url": "https://fastopic1.blogspot.com/2026/10/1.html",
+   "changes": [
+    "문장 다듬기"
+   ],
+   "cost_usd": 0.1737
   }
  ],
  "no_card": [],
- "remaining": 23,
- "checked_at": "2027-01-02T05:58+09:00",
- "last_result": "2027-01-01 고침 — gaganamissue https://gaganamissue.blogspot.com/2026/10/blog-post_11.html",
+ "remaining": 22,
+ "checked_at": "2027-01-03T04:01+09:00",
+ "last_result": "2027-01-02 고침 — fastopic1 https://fastopic1.blogspot.com/2026/10/1.html",
  "polish_skip": [
   {
    "url": "https://gaganam1.blogspot.com/2026/10/60.html",
@@ -800,6 +809,7 @@
   "https://issuepick1.blogspot.com/2026/10/blog-post_10.html",
   "https://picktopic1.blogspot.com/2026/10/2026.html",
   "https://issuecatch1.blogspot.com/2026/10/blog-post.html",
-  "https://gaganamissue.blogspot.com/2026/10/blog-post_11.html"
+  "https://gaganamissue.blogspot.com/2026/10/blog-post_11.html",
+  "https://fastopic1.blogspot.com/2026/10/1.html"
  ]
 }
